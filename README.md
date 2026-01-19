@@ -16,5 +16,5 @@ Programming languages I am comfortable with and continuously learning:
 
 
 ## GitHub Stats
-![GitHub Streak](https://streak-stats.demolab.com?user=sofpoca&theme=ocean-dark&fire=FF92EF&background=46%2C000000%2C290724&stroke=FFFFFF&dates=EB00C9&sideNums=FF99E9&sideLabels=FFFFFF)
+![sofpoca's Streak](https://github-readme-streak-stats.herokuapp.com/?user=sofpoca&theme=jolly&hide_border=false)
 # 🍒🌼🌺🌸🌷🌹🍄🍁🍓💐💗
